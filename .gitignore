@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+esp32_firmware/
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Generated reports & temporary files
+public/laporan/*.pdf
+scratch/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Arduino / ESP32 build outputs
+build/
+*.bin
+*.elf
+*.map
+
+# IDE & Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
