@@ -43,8 +43,6 @@ BABY_Antropometry/
 │   └── who_standards.json         # Data standar referensi WHO (BB/U, PB/U, IMT/U, BB/PB)
 ├── ESP32-code/
 │   └── ESP32-code.ino             # Simulator serial ESP32 pembacaan sensor berat & panjang
-├── esp32_firmware/
-│   └── esp32_firmware.ino         # Kode indikator LED NeoPixel (pin 6, 30 LED)
 ├── public/
 │   ├── css/
 │   │   ├── components.css
